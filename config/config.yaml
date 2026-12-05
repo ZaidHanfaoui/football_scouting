@@ -1,0 +1,24 @@
+seed: 42
+season: "2025/26"
+
+synthetic:
+  n_players: 700
+
+filters:
+  min_minutes: 900          # minutes minimales pour être analysé
+
+scouting:
+  hidden_gem:
+    min_score: 70           # score de scouting minimal (0-100)
+    max_age: 24             # âge maximal
+    max_value_percentile: 0.6   # valeur marchande <= 60e percentile du poste
+
+similarity:
+  top_n: 5
+
+clustering:
+  n_clusters: 3
+
+paths:
+  raw: data/raw
+  processed: data/processed

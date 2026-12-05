@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Données brutes volumineuses / sous licence (ne pas versionner)
+data/raw/*
+!data/raw/.gitkeep
+
+# Power BI : fichiers temporaires et cache
+*.pbix.tmp
+.pbi/
+**/.pbi/
+localSettings.json
+cache.abf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

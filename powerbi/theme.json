@@ -1,0 +1,11 @@
+{
+  "name": "Football Scouting",
+  "dataColors": ["#1F6F4A", "#F2B134", "#2D3E50", "#E4572E", "#76B041", "#8D99AE", "#4EA5D9", "#A23B72"],
+  "background": "#FFFFFF",
+  "foreground": "#2D3E50",
+  "tableAccent": "#1F6F4A",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#2D3E50" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#2D3E50" }
+  }
+}

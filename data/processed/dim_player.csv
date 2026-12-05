@@ -1,0 +1,616 @@
+player_id,player_name,age,nationality,club,league,position,preferred_foot,height_cm,market_value_m,contract_end_year
+P0001,Yassine Berg,21,Netherlands,PRI Club 05,Primeira Liga,W,Left,165,7.4,2029
+P0002,Leo Fontaine,26,Netherlands,LA  Club 03,La Liga,DM,Right,176,2.1,2029
+P0004,Samuel Fontaine,24,Senegal,SER Club 02,Serie A,AM,Left,187,7.6,2031
+P0005,Ivan Novak,28,Belgium,LA  Club 05,La Liga,CB,Right,191,0.7,2028
+P0006,Mateo Berg,27,Senegal,LA  Club 01,La Liga,ST,Right,182,3.3,2030
+P0007,Enzo Keller,27,Spain,SER Club 02,Serie A,W,Both,172,1.5,2026
+P0008,Ivan Keller,27,Morocco,PRI Club 05,Primeira Liga,W,Right,169,3.6,2031
+P0009,Victor Okafor,28,Morocco,PRE Club 04,Premier League,CB,Right,197,8.5,2028
+P0010,Noah Rossi,17,Portugal,SER Club 06,Serie A,DM,Right,180,10.8,2030
+P0011,Yassine Fontaine,24,Portugal,PRE Club 02,Premier League,FB,Right,188,7.4,2031
+P0012,Omar Fontaine,17,Argentina,LIG Club 06,Ligue 1,ST,Right,189,6.6,2030
+P0013,Jonas Petrov,26,Morocco,SER Club 07,Serie A,AM,Both,167,2.3,2031
+P0014,Karim Berg,25,Germany,PRI Club 04,Primeira Liga,W,Both,171,3.6,2026
+P0015,Mateo Duarte,30,Morocco,LIG Club 03,Ligue 1,DM,Right,178,5.0,2027
+P0016,Karim Garcia,30,England,PRI Club 05,Primeira Liga,CB,Right,187,1.3,2029
+P0017,Adam Jansen,26,Germany,ERE Club 05,Eredivisie,CM,Right,178,4.6,2029
+P0018,Amine Keller,23,France,BUN Club 01,Bundesliga,GK,Left,205,2.8,2026
+P0019,Samuel Yilmaz,28,Belgium,PRI Club 05,Primeira Liga,W,Right,169,1.3,2030
+P0020,Samuel Lambert,23,Italy,BUN Club 02,Bundesliga,AM,Right,177,3.2,2026
+P0022,Samuel Mansour,30,Senegal,BOT Club 08,Botola Pro,FB,Left,177,0.7,2026
+P0023,Jonas Duarte,23,Germany,LIG Club 05,Ligue 1,ST,Right,183,4.3,2028
+P0024,Luca Yilmaz,29,Brazil,ERE Club 07,Eredivisie,ST,Right,177,2.3,2030
+P0025,Felix Haddad,28,Germany,SER Club 03,Serie A,W,Right,175,3.2,2029
+P0026,Karim Okafor,21,Spain,PRI Club 08,Primeira Liga,CB,Right,190,3.5,2030
+P0027,Leo Ortiz,30,Spain,ERE Club 07,Eredivisie,DM,Right,183,6.5,2030
+P0028,Diego Fontaine,28,Italy,BOT Club 08,Botola Pro,GK,Right,193,2.3,2031
+P0029,Adam Keller,26,Morocco,SER Club 06,Serie A,CB,Right,194,2.4,2028
+P0030,Tiago Ortiz,22,Portugal,PRI Club 06,Primeira Liga,AM,Right,181,7.9,2031
+P0031,Yassine Berg,22,France,BUN Club 05,Bundesliga,W,Right,174,7.7,2029
+P0032,Noah Jansen,23,England,LA  Club 08,La Liga,ST,Right,176,3.0,2031
+P0033,Victor Rossi,28,Argentina,LA  Club 07,La Liga,FB,Both,174,3.3,2030
+P0034,Yassine Berg,21,France,LIG Club 04,Ligue 1,FB,Right,176,4.7,2026
+P0036,Karim Berg,20,France,PRE Club 01,Premier League,CB,Right,185,3.0,2031
+P0037,Tiago Costa,25,Portugal,BUN Club 02,Bundesliga,CB,Right,182,2.5,2026
+P0038,Mateo Ortiz,26,Morocco,ERE Club 01,Eredivisie,DM,Left,175,2.7,2031
+P0039,Ivan Garcia,36,Portugal,SER Club 02,Serie A,CB,Right,179,0.9,2026
+P0040,Rayan Mansour,20,Belgium,BOT Club 01,Botola Pro,AM,Right,175,6.3,2031
+P0041,Noah Silva,32,Belgium,PRI Club 08,Primeira Liga,DM,Right,174,2.9,2030
+P0042,Adam Jansen,26,Germany,LIG Club 01,Ligue 1,W,Right,169,12.9,2026
+P0043,Jonas Jansen,27,Portugal,BOT Club 06,Botola Pro,AM,Right,174,7.6,2030
+P0044,Jonas Benali,26,Belgium,BUN Club 03,Bundesliga,FB,Right,170,1.1,2026
+P0045,Tiago Mansour,27,Argentina,LA  Club 02,La Liga,W,Right,176,1.9,2029
+P0046,Hugo Yilmaz,25,England,PRE Club 06,Premier League,W,Right,178,1.5,2031
+P0047,Felix Ortiz,32,Morocco,BOT Club 08,Botola Pro,DM,Right,178,0.7,2027
+P0048,Victor Costa,24,Germany,BOT Club 07,Botola Pro,FB,Right,175,2.3,2027
+P0049,Mateo Keller,30,Portugal,ERE Club 08,Eredivisie,AM,Right,179,0.9,2028
+P0050,Rayan Jansen,23,Senegal,PRE Club 05,Premier League,CB,Right,183,2.1,2028
+P0051,Hugo Garcia,25,Belgium,SER Club 06,Serie A,CB,Right,183,2.9,2026
+P0052,Ivan Ortiz,21,Argentina,PRE Club 02,Premier League,GK,Right,196,2.3,2028
+P0054,Yassine Ortiz,32,Portugal,LA  Club 06,La Liga,AM,Right,179,1.8,2026
+P0055,Omar Silva,25,Germany,LIG Club 03,Ligue 1,AM,Right,181,18.1,2027
+P0056,Karim Moreau,25,Morocco,PRE Club 03,Premier League,W,Right,164,2.9,2026
+P0057,Omar Okafor,21,Morocco,BOT Club 05,Botola Pro,DM,Both,188,3.4,2031
+P0058,Tiago Fontaine,25,Senegal,BUN Club 01,Bundesliga,CM,Left,180,2.2,2031
+P0059,Rayan Fontaine,19,Portugal,SER Club 07,Serie A,CB,Right,192,16.5,2028
+P0061,Yassine Benali,26,France,PRI Club 01,Primeira Liga,AM,Right,176,3.9,2028
+P0062,Enzo Garcia,31,Senegal,SER Club 03,Serie A,DM,Left,180,0.6,2031
+P0063,Karim Rossi,37,Portugal,PRE Club 07,Premier League,CM,Left,180,2.0,2027
+P0064,Adam Duarte,23,Belgium,PRE Club 03,Premier League,W,Right,172,3.5,2027
+P0065,Victor Novak,32,Morocco,PRI Club 05,Primeira Liga,AM,Right,180,4.1,2030
+P0066,Ivan Yilmaz,27,Morocco,PRE Club 07,Premier League,CM,Right,170,10.9,2027
+P0067,Diego Moreau,25,Spain,ERE Club 01,Eredivisie,CM,Left,175,2.7,2030
+P0069,Yassine Novak,26,Argentina,PRI Club 03,Primeira Liga,GK,Right,187,1.9,2028
+P0070,Jonas Haddad,26,England,PRE Club 06,Premier League,DM,Right,180,5.7,2028
+P0071,Karim Novak,24,Spain,BOT Club 02,Botola Pro,CB,Right,183,6.4,2030
+P0072,Hugo Ferreira,20,Italy,ERE Club 02,Eredivisie,DM,Right,183,8.5,2026
+P0073,Hugo Berg,19,England,BUN Club 07,Bundesliga,W,Left,170,3.0,2030
+P0074,Samuel Lambert,28,France,LA  Club 07,La Liga,CB,Right,186,6.2,2030
+P0077,Tiago Ferreira,26,Belgium,BUN Club 04,Bundesliga,FB,Right,181,2.9,2030
+P0078,Ivan Costa,29,England,BUN Club 02,Bundesliga,AM,Left,180,4.5,2029
+P0079,Hugo Haddad,26,England,LA  Club 03,La Liga,CM,Right,183,2.5,2028
+P0080,Marco Berg,23,Germany,BUN Club 06,Bundesliga,W,Left,175,2.4,2028
+P0081,Karim Okafor,31,Netherlands,LA  Club 03,La Liga,AM,Right,192,4.6,2030
+P0082,Samuel Lambert,32,Argentina,PRE Club 04,Premier League,DM,Right,186,2.0,2028
+P0084,Rayan Keller,30,France,PRE Club 04,Premier League,CB,Right,183,1.8,2026
+P0085,Mateo Ortiz,31,Belgium,BUN Club 02,Bundesliga,GK,Right,190,3.0,2027
+P0086,Ivan Ferreira,30,Brazil,PRI Club 01,Primeira Liga,CB,Right,194,2.8,2027
+P0087,Leo Petrov,28,Spain,LA  Club 02,La Liga,W,Right,183,4.5,2028
+P0088,Diego Fontaine,28,Netherlands,PRE Club 05,Premier League,DM,Right,188,4.1,2029
+P0089,Yassine Ferreira,28,Senegal,PRE Club 03,Premier League,CB,Right,191,3.2,2030
+P0090,Amine Lambert,21,Spain,LIG Club 01,Ligue 1,CM,Right,172,7.5,2028
+P0091,Mateo Haddad,28,France,SER Club 05,Serie A,CB,Left,189,1.5,2026
+P0092,Yassine Rossi,20,England,BUN Club 02,Bundesliga,AM,Both,170,11.3,2029
+P0093,Diego Okafor,22,Belgium,PRE Club 01,Premier League,DM,Right,174,5.8,2026
+P0094,Samuel Petrov,31,Spain,SER Club 02,Serie A,DM,Left,182,3.5,2031
+P0095,Diego Benali,29,England,BUN Club 04,Bundesliga,FB,Left,180,4.5,2030
+P0097,Leo Silva,24,Belgium,LIG Club 02,Ligue 1,FB,Right,179,2.6,2027
+P0098,Tiago Ortiz,21,Italy,PRI Club 03,Primeira Liga,CB,Right,190,5.4,2026
+P0100,Karim Ortiz,26,Belgium,PRI Club 03,Primeira Liga,ST,Left,181,3.7,2026
+P0101,Samuel Duarte,26,England,LIG Club 06,Ligue 1,ST,Left,174,2.2,2031
+P0102,Jonas Garcia,30,Netherlands,SER Club 03,Serie A,AM,Right,166,3.9,2026
+P0103,Rayan Moreau,24,Italy,LA  Club 06,La Liga,FB,Right,181,12.3,2029
+P0104,Mateo Ortiz,27,Spain,SER Club 08,Serie A,ST,Left,178,5.5,2029
+P0106,Ivan Silva,27,France,LA  Club 05,La Liga,AM,Right,182,1.0,2030
+P0107,Enzo Jansen,26,Italy,BOT Club 06,Botola Pro,DM,Right,178,8.3,2026
+P0108,Karim Costa,22,France,BUN Club 08,Bundesliga,FB,Right,180,8.6,2031
+P0109,Yassine Costa,25,Senegal,PRI Club 07,Primeira Liga,CB,Right,184,2.7,2030
+P0110,Karim Novak,25,Netherlands,ERE Club 03,Eredivisie,ST,Right,173,4.2,2029
+P0111,Ivan Fontaine,24,Portugal,SER Club 02,Serie A,DM,Left,182,8.1,2031
+P0112,Diego Garcia,33,Senegal,LA  Club 01,La Liga,CB,Both,185,3.4,2028
+P0113,Amine Novak,25,Brazil,ERE Club 08,Eredivisie,FB,Right,175,7.3,2027
+P0114,Amine Berg,24,Brazil,SER Club 05,Serie A,CM,Right,188,4.0,2026
+P0115,Samuel Novak,17,Italy,LA  Club 03,La Liga,CB,Right,179,4.2,2031
+P0116,Diego Berg,22,Morocco,BOT Club 03,Botola Pro,W,Right,176,8.4,2028
+P0117,Felix Silva,24,Italy,BUN Club 03,Bundesliga,W,Right,169,5.5,2030
+P0118,Samuel Haddad,23,Netherlands,PRE Club 07,Premier League,AM,Right,181,2.9,2027
+P0119,Felix Benali,31,Belgium,BUN Club 05,Bundesliga,DM,Right,182,3.3,2031
+P0120,Enzo Fontaine,25,Portugal,BUN Club 08,Bundesliga,AM,Right,178,5.2,2031
+P0121,Samuel Silva,31,Germany,PRI Club 03,Primeira Liga,CM,Right,173,3.3,2027
+P0122,Yassine Novak,26,Argentina,ERE Club 04,Eredivisie,AM,Left,172,2.7,2028
+P0123,Amine Yilmaz,26,Senegal,LA  Club 01,La Liga,CB,Right,192,1.9,2030
+P0124,Omar Fontaine,25,Morocco,LA  Club 08,La Liga,DM,Right,190,11.5,2027
+P0125,Yassine Ferreira,26,Germany,LIG Club 05,Ligue 1,GK,Left,192,2.7,2026
+P0126,Hugo Novak,33,Argentina,PRE Club 05,Premier League,CM,Right,174,2.0,2027
+P0128,Leo Novak,17,Belgium,LA  Club 03,La Liga,CB,Right,199,8.3,2026
+P0129,Leo Rossi,23,Germany,PRE Club 08,Premier League,CB,Right,188,2.8,2028
+P0130,Victor Costa,26,Brazil,BOT Club 04,Botola Pro,CM,Right,185,1.4,2031
+P0131,Mateo Petrov,28,Argentina,PRE Club 06,Premier League,CB,Right,183,0.9,2026
+P0132,Felix Costa,27,France,PRE Club 01,Premier League,ST,Right,182,3.4,2026
+P0133,Marco Lambert,24,Italy,BOT Club 03,Botola Pro,CM,Right,181,3.8,2028
+P0134,Rayan Garcia,30,Spain,LA  Club 07,La Liga,FB,Right,179,1.2,2026
+P0135,Adam Berg,30,Brazil,PRI Club 01,Primeira Liga,CM,Right,174,4.0,2026
+P0136,Amine Jansen,26,Portugal,PRE Club 01,Premier League,GK,Right,186,1.6,2027
+P0137,Diego Fontaine,30,Italy,LA  Club 07,La Liga,ST,Right,187,3.0,2026
+P0138,Hugo Berg,27,Brazil,PRE Club 03,Premier League,CM,Left,184,2.7,2030
+P0139,Amine Petrov,23,Senegal,ERE Club 03,Eredivisie,W,Right,182,2.8,2026
+P0140,Karim Garcia,28,Belgium,LIG Club 05,Ligue 1,CB,Right,196,4.5,2029
+P0141,Felix Silva,26,France,BUN Club 02,Bundesliga,CM,Right,179,2.2,2030
+P0142,Luca Mansour,26,Netherlands,LA  Club 01,La Liga,CM,Right,176,1.7,2029
+P0143,Adam Haddad,32,France,PRE Club 01,Premier League,ST,Left,189,5.9,2029
+P0144,Victor Benali,17,Portugal,LIG Club 01,Ligue 1,CM,Right,182,10.9,2028
+P0145,Rayan Keller,20,England,LA  Club 02,La Liga,DM,Right,176,4.1,2031
+P0146,Luca Haddad,21,Senegal,LIG Club 06,Ligue 1,FB,Left,172,7.6,2026
+P0147,Diego Silva,24,Italy,ERE Club 03,Eredivisie,FB,Left,179,2.1,2026
+P0148,Tiago Berg,24,Germany,PRI Club 01,Primeira Liga,CM,Right,177,13.2,2031
+P0149,Hugo Okafor,19,Senegal,BUN Club 01,Bundesliga,DM,Right,181,16.7,2026
+P0150,Jonas Lambert,21,Senegal,PRE Club 04,Premier League,GK,Right,195,9.2,2027
+P0151,Hugo Costa,22,Germany,SER Club 07,Serie A,W,Right,178,3.7,2027
+P0152,Enzo Moreau,36,France,PRI Club 03,Primeira Liga,ST,Right,189,1.4,2026
+P0153,Yassine Lambert,33,Morocco,LIG Club 01,Ligue 1,CB,Right,177,3.4,2026
+P0154,Jonas Silva,24,Netherlands,LIG Club 02,Ligue 1,CM,Left,179,1.8,2029
+P0155,Diego Duarte,24,Morocco,BUN Club 04,Bundesliga,CB,Right,190,5.9,2029
+P0156,Yassine Jansen,21,Belgium,LA  Club 02,La Liga,AM,Right,168,17.9,2026
+P0157,Victor Benali,17,Senegal,BOT Club 08,Botola Pro,FB,Right,174,4.0,2031
+P0158,Karim Garcia,25,Senegal,PRI Club 07,Primeira Liga,AM,Right,172,4.2,2026
+P0160,Omar Moreau,25,England,PRI Club 08,Primeira Liga,W,Left,182,1.9,2030
+P0161,Adam Benali,19,Senegal,SER Club 03,Serie A,CB,Right,197,2.2,2029
+P0162,Rayan Fontaine,22,Brazil,SER Club 02,Serie A,ST,Right,178,5.3,2028
+P0163,Luca Novak,26,Netherlands,LA  Club 08,La Liga,CB,Right,190,7.4,2026
+P0164,Ivan Petrov,27,Senegal,BOT Club 08,Botola Pro,GK,Right,193,9.2,2027
+P0165,Victor Ferreira,27,England,LIG Club 03,Ligue 1,CM,Right,180,2.2,2031
+P0166,Samuel Silva,20,Portugal,BUN Club 05,Bundesliga,FB,Both,179,5.4,2028
+P0168,Enzo Berg,22,Netherlands,LIG Club 06,Ligue 1,W,Right,182,3.4,2030
+P0169,Yassine Ferreira,28,Argentina,BOT Club 06,Botola Pro,FB,Both,183,3.0,2030
+P0170,Marco Benali,25,France,BOT Club 06,Botola Pro,ST,Right,177,1.2,2026
+P0171,Felix Mansour,20,Senegal,PRE Club 05,Premier League,FB,Both,181,9.0,2026
+P0172,Rayan Fontaine,24,Italy,SER Club 06,Serie A,CM,Right,182,2.5,2026
+P0173,Noah Jansen,27,England,ERE Club 05,Eredivisie,FB,Right,179,5.5,2026
+P0174,Victor Okafor,28,Portugal,PRI Club 07,Primeira Liga,ST,Both,188,1.3,2029
+P0175,Tiago Jansen,25,Germany,LA  Club 02,La Liga,CB,Right,188,6.9,2026
+P0176,Felix Fontaine,32,France,SER Club 04,Serie A,GK,Right,191,3.0,2029
+P0177,Felix Ortiz,30,France,LIG Club 04,Ligue 1,DM,Right,182,3.6,2027
+P0178,Hugo Mansour,24,Argentina,PRI Club 05,Primeira Liga,ST,Right,172,2.4,2031
+P0179,Ivan Ortiz,29,Brazil,PRE Club 02,Premier League,ST,Right,182,1.2,2030
+P0180,Marco Yilmaz,34,England,LIG Club 03,Ligue 1,W,Right,171,0.9,2028
+P0182,Noah Lambert,20,Belgium,LA  Club 01,La Liga,ST,Right,189,3.4,2026
+P0183,Tiago Duarte,22,Belgium,LIG Club 06,Ligue 1,CM,Right,181,6.4,2026
+P0184,Enzo Fontaine,32,Spain,BUN Club 06,Bundesliga,FB,Right,177,0.9,2029
+P0185,Mateo Benali,21,Netherlands,ERE Club 04,Eredivisie,W,Right,171,3.4,2026
+P0186,Rayan Ortiz,20,Belgium,SER Club 01,Serie A,AM,Right,177,3.1,2029
+P0187,Diego Jansen,23,Germany,PRI Club 01,Primeira Liga,FB,Right,182,11.7,2028
+P0188,Felix Okafor,27,France,PRE Club 03,Premier League,CB,Right,183,5.0,2026
+P0189,Jonas Novak,25,England,PRI Club 01,Primeira Liga,W,Right,174,3.5,2029
+P0190,Tiago Mansour,23,Morocco,PRE Club 01,Premier League,FB,Right,181,10.4,2029
+P0191,Mateo Jansen,23,France,ERE Club 02,Eredivisie,ST,Right,172,1.5,2030
+P0192,Samuel Yilmaz,23,England,SER Club 02,Serie A,FB,Right,177,3.3,2027
+P0193,Yassine Yilmaz,22,Argentina,BUN Club 07,Bundesliga,CB,Both,185,4.8,2029
+P0194,Ivan Petrov,35,France,PRE Club 06,Premier League,W,Left,173,2.0,2031
+P0195,Enzo Petrov,27,Germany,ERE Club 01,Eredivisie,CB,Right,184,2.4,2027
+P0196,Amine Haddad,29,France,LA  Club 06,La Liga,CB,Both,188,1.1,2031
+P0197,Rayan Okafor,23,Belgium,ERE Club 02,Eredivisie,CM,Left,188,7.0,2030
+P0198,Yassine Garcia,25,France,ERE Club 04,Eredivisie,ST,Right,180,3.9,2028
+P0199,Omar Mansour,23,Senegal,PRI Club 01,Primeira Liga,CB,Left,188,0.7,2031
+P0201,Diego Benali,20,Portugal,SER Club 02,Serie A,W,Right,171,0.8,2027
+P0202,Jonas Novak,18,Senegal,ERE Club 04,Eredivisie,ST,Right,191,3.4,2031
+P0204,Adam Fontaine,20,Spain,SER Club 03,Serie A,CB,Right,196,3.3,2026
+P0205,Marco Duarte,31,France,PRE Club 05,Premier League,GK,Both,194,2.1,2026
+P0206,Adam Silva,25,Spain,BOT Club 06,Botola Pro,CB,Right,189,1.4,2028
+P0209,Felix Fontaine,29,Spain,LA  Club 05,La Liga,CB,Right,187,6.0,2029
+P0210,Diego Berg,22,Italy,LA  Club 04,La Liga,CM,Left,182,3.9,2026
+P0212,Felix Silva,29,Argentina,LA  Club 04,La Liga,CM,Right,176,3.5,2028
+P0213,Rayan Duarte,23,Brazil,ERE Club 01,Eredivisie,CB,Right,186,3.8,2028
+P0214,Diego Keller,28,Belgium,ERE Club 08,Eredivisie,W,Right,179,3.4,2027
+P0215,Noah Jansen,28,Belgium,PRE Club 03,Premier League,AM,Right,182,5.0,2027
+P0216,Jonas Keller,23,Senegal,LA  Club 07,La Liga,W,Left,171,1.9,2031
+P0217,Hugo Berg,21,Morocco,PRI Club 08,Primeira Liga,CB,Left,184,2.4,2029
+P0218,Omar Garcia,21,England,LIG Club 04,Ligue 1,CB,Right,189,2.8,2028
+P0219,Karim Garcia,26,Argentina,PRE Club 07,Premier League,ST,Right,190,8.2,2026
+P0221,Yassine Haddad,22,Morocco,SER Club 02,Serie A,FB,Right,171,17.5,2028
+P0222,Noah Okafor,26,Senegal,PRE Club 01,Premier League,CM,Right,177,3.5,2028
+P0224,Ivan Silva,28,Italy,PRE Club 08,Premier League,ST,Right,181,3.0,2026
+P0225,Leo Novak,32,Belgium,LIG Club 04,Ligue 1,FB,Both,185,1.2,2029
+P0226,Marco Silva,31,France,BOT Club 03,Botola Pro,ST,Right,175,1.2,2031
+P0227,Ivan Jansen,21,Argentina,LIG Club 04,Ligue 1,GK,Right,182,4.8,2028
+P0228,Marco Duarte,33,Netherlands,LIG Club 03,Ligue 1,CM,Right,174,0.7,2026
+P0229,Yassine Berg,23,Netherlands,BUN Club 07,Bundesliga,AM,Right,177,1.0,2027
+P0230,Yassine Ferreira,30,France,LA  Club 08,La Liga,CB,Right,190,3.7,2026
+P0231,Karim Lambert,26,Morocco,LIG Club 01,Ligue 1,CB,Right,189,1.2,2029
+P0232,Enzo Yilmaz,24,England,BOT Club 06,Botola Pro,DM,Left,187,4.0,2028
+P0234,Ivan Ferreira,25,Argentina,BOT Club 01,Botola Pro,CM,Right,184,2.2,2030
+P0235,Enzo Ortiz,19,England,BUN Club 08,Bundesliga,ST,Left,180,36.6,2027
+P0237,Hugo Keller,32,Portugal,LA  Club 02,La Liga,DM,Right,174,1.4,2031
+P0238,Omar Mansour,22,Germany,LIG Club 01,Ligue 1,W,Right,174,2.7,2026
+P0240,Marco Jansen,22,Morocco,SER Club 05,Serie A,CB,Left,193,5.3,2027
+P0242,Enzo Silva,29,Argentina,PRE Club 01,Premier League,W,Right,174,5.7,2027
+P0243,Omar Ortiz,25,Argentina,BUN Club 01,Bundesliga,CB,Right,182,1.5,2031
+P0244,Karim Yilmaz,33,Italy,LIG Club 08,Ligue 1,CM,Right,181,1.6,2026
+P0245,Ivan Novak,23,Senegal,LA  Club 07,La Liga,CM,Left,182,3.9,2031
+P0246,Hugo Duarte,30,Portugal,SER Club 08,Serie A,ST,Right,188,2.1,2029
+P0247,Enzo Yilmaz,26,Belgium,SER Club 05,Serie A,CM,Left,175,2.1,2026
+P0248,Noah Okafor,29,Netherlands,ERE Club 05,Eredivisie,DM,Right,186,2.0,2026
+P0249,Samuel Rossi,24,England,BOT Club 07,Botola Pro,FB,Right,184,1.8,2026
+P0251,Jonas Ferreira,25,Belgium,LA  Club 04,La Liga,AM,Right,179,5.6,2027
+P0253,Enzo Berg,28,Netherlands,PRE Club 04,Premier League,DM,Right,180,3.0,2027
+P0254,Adam Moreau,28,Spain,LIG Club 01,Ligue 1,FB,Right,171,2.4,2030
+P0255,Marco Haddad,28,Brazil,LA  Club 02,La Liga,CB,Right,192,4.0,2027
+P0256,Mateo Petrov,32,Morocco,LA  Club 06,La Liga,W,Right,168,2.6,2027
+P0257,Mateo Ferreira,32,Senegal,PRI Club 07,Primeira Liga,W,Right,173,2.8,2027
+P0258,Samuel Lambert,24,Netherlands,PRI Club 01,Primeira Liga,CB,Right,187,3.4,2027
+P0259,Omar Jansen,27,Morocco,PRI Club 01,Primeira Liga,GK,Right,194,9.1,2031
+P0260,Jonas Benali,23,Spain,SER Club 01,Serie A,CM,Right,175,2.0,2027
+P0261,Adam Garcia,26,Argentina,LIG Club 07,Ligue 1,CB,Left,184,6.2,2027
+P0262,Mateo Moreau,23,Morocco,LIG Club 03,Ligue 1,W,Right,174,2.6,2031
+P0263,Karim Novak,32,France,LA  Club 03,La Liga,FB,Left,182,3.2,2029
+P0266,Karim Moreau,31,Spain,BUN Club 04,Bundesliga,CB,Right,189,4.2,2027
+P0267,Luca Haddad,17,Brazil,PRI Club 07,Primeira Liga,FB,Both,172,3.3,2026
+P0269,Diego Lambert,29,Spain,LIG Club 02,Ligue 1,CB,Right,182,1.9,2030
+P0270,Jonas Yilmaz,26,Spain,ERE Club 07,Eredivisie,GK,Right,187,1.3,2027
+P0271,Karim Jansen,27,Belgium,PRI Club 05,Primeira Liga,GK,Right,187,2.7,2030
+P0272,Amine Petrov,20,Netherlands,LIG Club 05,Ligue 1,CB,Right,187,2.9,2026
+P0273,Marco Rossi,25,Italy,SER Club 02,Serie A,GK,Left,192,2.4,2030
+P0274,Felix Petrov,34,Italy,PRI Club 07,Primeira Liga,CM,Right,180,1.7,2026
+P0275,Yassine Silva,29,Morocco,ERE Club 08,Eredivisie,AM,Left,176,0.6,2028
+P0276,Rayan Benali,26,Argentina,BOT Club 04,Botola Pro,DM,Right,174,2.3,2029
+P0277,Leo Costa,24,Argentina,LA  Club 01,La Liga,FB,Right,181,4.2,2027
+P0278,Victor Benali,24,Italy,BUN Club 07,Bundesliga,CM,Right,178,4.9,2029
+P0279,Luca Garcia,17,Argentina,BOT Club 08,Botola Pro,ST,Right,188,6.6,2030
+P0280,Mateo Ferreira,27,England,LIG Club 05,Ligue 1,W,Right,170,5.6,2029
+P0281,Marco Ortiz,29,Italy,BOT Club 05,Botola Pro,GK,Right,182,4.0,2028
+P0282,Jonas Jansen,19,France,PRE Club 02,Premier League,CB,Right,187,7.9,2030
+P0283,Ivan Lambert,23,Belgium,PRE Club 01,Premier League,CB,Right,193,4.9,2030
+P0284,Mateo Duarte,21,Portugal,PRI Club 08,Primeira Liga,FB,Right,178,3.7,2027
+P0285,Tiago Moreau,21,Senegal,SER Club 04,Serie A,CM,Right,177,12.3,2030
+P0286,Samuel Mansour,26,Germany,LIG Club 03,Ligue 1,DM,Right,177,3.7,2031
+P0287,Hugo Duarte,17,Germany,BUN Club 06,Bundesliga,GK,Right,199,2.6,2030
+P0288,Karim Garcia,28,Italy,BUN Club 01,Bundesliga,FB,Right,172,5.4,2030
+P0290,Marco Yilmaz,24,Morocco,PRE Club 02,Premier League,CB,Right,190,2.3,2030
+P0291,Jonas Lambert,17,Spain,PRI Club 04,Primeira Liga,W,Right,165,8.5,2027
+P0292,Jonas Keller,21,England,BOT Club 03,Botola Pro,GK,Right,196,4.2,2030
+P0293,Ivan Lambert,31,Portugal,ERE Club 02,Eredivisie,ST,Right,185,0.4,2027
+P0295,Tiago Keller,24,Portugal,LA  Club 03,La Liga,W,Right,177,6.1,2031
+P0296,Karim Garcia,21,Germany,ERE Club 05,Eredivisie,ST,Left,181,2.1,2027
+P0297,Luca Benali,29,Portugal,BUN Club 05,Bundesliga,ST,Left,177,10.0,2031
+P0298,Rayan Ferreira,23,Spain,LA  Club 08,La Liga,W,Right,173,6.5,2028
+P0299,Victor Moreau,27,Senegal,SER Club 07,Serie A,W,Right,169,2.3,2027
+P0300,Diego Jansen,28,Argentina,BOT Club 03,Botola Pro,AM,Right,178,5.7,2026
+P0301,Ivan Garcia,33,Spain,SER Club 08,Serie A,W,Both,178,2.4,2029
+P0302,Hugo Ferreira,25,Portugal,LA  Club 05,La Liga,CB,Right,194,4.2,2028
+P0303,Felix Lambert,27,Portugal,ERE Club 02,Eredivisie,CM,Right,180,2.2,2029
+P0304,Samuel Ferreira,19,Italy,LA  Club 03,La Liga,CM,Right,183,10.6,2026
+P0305,Luca Lambert,30,Spain,BOT Club 06,Botola Pro,W,Right,173,1.9,2027
+P0306,Adam Okafor,22,Senegal,PRI Club 07,Primeira Liga,DM,Right,179,4.4,2026
+P0308,Hugo Mansour,25,Portugal,BOT Club 02,Botola Pro,AM,Right,174,1.9,2031
+P0309,Jonas Mansour,19,Italy,LA  Club 02,La Liga,FB,Right,178,5.5,2026
+P0310,Samuel Novak,26,Netherlands,LA  Club 01,La Liga,CB,Left,182,1.5,2030
+P0311,Luca Garcia,30,France,SER Club 06,Serie A,DM,Left,177,1.1,2026
+P0312,Samuel Benali,27,Brazil,BUN Club 05,Bundesliga,DM,Right,184,3.4,2029
+P0313,Samuel Garcia,19,Portugal,BOT Club 04,Botola Pro,CB,Right,191,0.9,2031
+P0315,Marco Costa,29,Netherlands,ERE Club 07,Eredivisie,FB,Left,180,1.3,2027
+P0316,Ivan Lambert,18,Italy,BOT Club 07,Botola Pro,FB,Left,174,5.8,2029
+P0317,Karim Novak,21,Morocco,ERE Club 02,Eredivisie,FB,Right,177,2.1,2027
+P0318,Hugo Ortiz,29,Senegal,BUN Club 05,Bundesliga,AM,Left,183,7.7,2031
+P0319,Mateo Benali,27,Brazil,BUN Club 08,Bundesliga,FB,Right,181,2.4,2031
+P0321,Ivan Silva,33,England,PRE Club 03,Premier League,ST,Right,192,3.0,2029
+P0322,Adam Keller,27,Senegal,ERE Club 04,Eredivisie,CM,Right,174,1.7,2029
+P0323,Marco Moreau,28,Argentina,ERE Club 08,Eredivisie,FB,Right,172,4.4,2030
+P0325,Adam Berg,25,Senegal,LIG Club 05,Ligue 1,W,Both,173,7.4,2031
+P0326,Yassine Yilmaz,22,Argentina,PRI Club 01,Primeira Liga,AM,Right,164,5.1,2028
+P0327,Tiago Berg,27,Portugal,BOT Club 08,Botola Pro,W,Left,173,4.9,2026
+P0329,Adam Garcia,23,Netherlands,BUN Club 01,Bundesliga,AM,Right,180,1.6,2029
+P0330,Noah Lambert,21,Germany,PRE Club 03,Premier League,FB,Both,179,3.5,2031
+P0331,Enzo Keller,35,Senegal,PRI Club 02,Primeira Liga,W,Right,171,1.4,2028
+P0332,Mateo Costa,27,Morocco,BOT Club 04,Botola Pro,CB,Right,190,5.6,2028
+P0334,Noah Rossi,29,Netherlands,PRI Club 03,Primeira Liga,ST,Right,178,2.6,2028
+P0335,Marco Rossi,25,Portugal,PRI Club 05,Primeira Liga,CB,Left,185,2.5,2030
+P0336,Tiago Okafor,24,Belgium,PRI Club 05,Primeira Liga,CM,Right,167,6.7,2028
+P0337,Jonas Benali,28,Morocco,LIG Club 08,Ligue 1,CB,Right,182,1.3,2030
+P0338,Yassine Moreau,20,Brazil,PRE Club 04,Premier League,W,Right,170,5.9,2028
+P0340,Mateo Moreau,34,England,LA  Club 06,La Liga,ST,Left,177,3.6,2031
+P0341,Marco Benali,27,Senegal,BUN Club 02,Bundesliga,CB,Right,184,3.1,2029
+P0342,Hugo Mansour,24,Spain,ERE Club 06,Eredivisie,ST,Left,176,3.6,2030
+P0343,Samuel Yilmaz,23,Morocco,BUN Club 07,Bundesliga,W,Right,175,1.9,2029
+P0344,Omar Mansour,24,Brazil,PRE Club 03,Premier League,CM,Left,180,4.4,2028
+P0345,Felix Keller,24,Netherlands,LA  Club 02,La Liga,W,Right,176,3.3,2031
+P0346,Karim Okafor,24,France,BOT Club 03,Botola Pro,W,Right,174,1.2,2028
+P0347,Yassine Moreau,29,Argentina,BOT Club 03,Botola Pro,ST,Right,174,3.4,2031
+P0349,Luca Ortiz,29,Italy,PRI Club 07,Primeira Liga,CM,Left,176,4.3,2026
+P0350,Marco Yilmaz,24,Spain,ERE Club 05,Eredivisie,CB,Right,185,2.7,2026
+P0351,Ivan Garcia,27,Netherlands,BOT Club 02,Botola Pro,CM,Right,178,1.9,2031
+P0352,Samuel Rossi,21,Germany,BOT Club 03,Botola Pro,CB,Left,194,3.5,2029
+P0353,Marco Ferreira,31,Belgium,ERE Club 06,Eredivisie,CM,Right,182,4.0,2028
+P0354,Omar Duarte,31,Senegal,BUN Club 03,Bundesliga,CM,Right,173,4.5,2030
+P0355,Rayan Duarte,30,Belgium,ERE Club 05,Eredivisie,DM,Both,184,2.8,2029
+P0356,Marco Yilmaz,19,Portugal,SER Club 06,Serie A,CM,Right,181,6.1,2029
+P0357,Amine Lambert,29,Belgium,SER Club 03,Serie A,W,Left,170,1.7,2030
+P0358,Rayan Berg,27,France,LIG Club 06,Ligue 1,W,Right,178,1.0,2027
+P0360,Felix Rossi,25,France,LIG Club 02,Ligue 1,CM,Right,171,3.4,2030
+P0361,Samuel Haddad,27,Argentina,BUN Club 03,Bundesliga,ST,Right,184,4.3,2026
+P0362,Ivan Rossi,28,Portugal,BUN Club 04,Bundesliga,CB,Right,188,3.8,2030
+P0363,Rayan Ortiz,26,Germany,PRE Club 01,Premier League,CB,Left,186,3.5,2026
+P0364,Diego Mansour,27,Germany,LIG Club 08,Ligue 1,CB,Right,187,1.2,2027
+P0365,Yassine Duarte,32,Netherlands,LIG Club 05,Ligue 1,AM,Both,172,0.9,2030
+P0366,Mateo Costa,31,Italy,BOT Club 01,Botola Pro,DM,Right,184,4.2,2029
+P0368,Luca Ortiz,24,Netherlands,BUN Club 07,Bundesliga,AM,Left,177,2.8,2029
+P0369,Omar Fontaine,25,Italy,PRE Club 01,Premier League,FB,Right,179,6.9,2026
+P0370,Samuel Duarte,18,Italy,LA  Club 02,La Liga,ST,Right,176,11.1,2031
+P0371,Enzo Ortiz,26,Brazil,SER Club 03,Serie A,W,Left,170,5.9,2027
+P0372,Noah Duarte,31,Netherlands,BUN Club 05,Bundesliga,FB,Right,166,2.4,2026
+P0373,Adam Keller,21,Germany,SER Club 06,Serie A,FB,Right,180,3.7,2031
+P0374,Marco Fontaine,27,Brazil,BUN Club 04,Bundesliga,FB,Right,171,2.0,2027
+P0376,Tiago Costa,23,Italy,LA  Club 01,La Liga,CB,Right,189,8.7,2028
+P0377,Noah Berg,32,Portugal,SER Club 06,Serie A,ST,Right,185,3.2,2030
+P0378,Ivan Duarte,23,Spain,LA  Club 08,La Liga,DM,Right,175,3.8,2026
+P0379,Amine Duarte,27,Spain,SER Club 05,Serie A,DM,Right,181,4.5,2026
+P0380,Hugo Ferreira,18,Italy,ERE Club 04,Eredivisie,W,Right,182,7.3,2028
+P0382,Omar Novak,28,France,SER Club 08,Serie A,ST,Right,187,6.3,2030
+P0383,Felix Fontaine,25,Belgium,PRE Club 01,Premier League,W,Right,176,2.6,2029
+P0384,Noah Berg,28,Germany,BOT Club 03,Botola Pro,DM,Right,176,1.1,2026
+P0385,Karim Yilmaz,20,Senegal,ERE Club 02,Eredivisie,FB,Left,181,8.3,2031
+P0387,Leo Petrov,24,Senegal,LA  Club 04,La Liga,AM,Right,179,2.4,2031
+P0388,Yassine Duarte,25,Senegal,PRE Club 08,Premier League,ST,Right,179,4.0,2031
+P0389,Rayan Ortiz,23,Spain,BUN Club 06,Bundesliga,CB,Right,186,5.0,2026
+P0390,Luca Rossi,23,Brazil,PRI Club 05,Primeira Liga,W,Left,175,2.5,2029
+P0391,Luca Yilmaz,28,Argentina,LIG Club 05,Ligue 1,AM,Left,177,2.4,2028
+P0392,Enzo Duarte,27,Portugal,BOT Club 02,Botola Pro,CB,Left,189,10.7,2028
+P0393,Diego Petrov,28,France,SER Club 05,Serie A,CM,Right,175,0.9,2027
+P0394,Yassine Duarte,25,Portugal,SER Club 06,Serie A,AM,Right,169,2.9,2029
+P0395,Rayan Moreau,28,Senegal,BUN Club 08,Bundesliga,GK,Right,198,2.2,2028
+P0397,Luca Garcia,35,Brazil,BOT Club 08,Botola Pro,W,Right,176,1.6,2027
+P0398,Ivan Berg,19,Italy,LA  Club 08,La Liga,FB,Right,170,7.6,2026
+P0399,Karim Lambert,31,Germany,BUN Club 05,Bundesliga,DM,Right,177,2.3,2031
+P0400,Ivan Keller,31,Germany,LIG Club 04,Ligue 1,DM,Left,184,3.1,2030
+P0401,Diego Silva,22,Brazil,PRE Club 02,Premier League,FB,Right,184,3.7,2028
+P0402,Hugo Silva,35,Germany,BUN Club 03,Bundesliga,ST,Right,176,1.1,2028
+P0403,Amine Haddad,30,Morocco,BUN Club 08,Bundesliga,W,Left,173,3.8,2026
+P0404,Marco Haddad,30,France,SER Club 02,Serie A,CB,Left,188,4.0,2027
+P0405,Leo Lambert,26,Germany,LA  Club 04,La Liga,ST,Right,186,7.8,2031
+P0407,Yassine Fontaine,25,Spain,PRE Club 02,Premier League,FB,Right,169,4.9,2026
+P0408,Leo Novak,27,England,BUN Club 08,Bundesliga,W,Right,177,2.8,2031
+P0410,Felix Fontaine,26,England,BOT Club 01,Botola Pro,ST,Right,182,2.9,2026
+P0411,Felix Garcia,22,Portugal,LA  Club 02,La Liga,AM,Right,178,5.2,2028
+P0412,Mateo Benali,29,Spain,ERE Club 06,Eredivisie,AM,Right,174,16.4,2030
+P0413,Leo Okafor,29,England,ERE Club 07,Eredivisie,CB,Right,183,3.8,2028
+P0414,Jonas Yilmaz,28,Morocco,BUN Club 08,Bundesliga,ST,Left,187,2.2,2028
+P0415,Diego Mansour,29,Argentina,BOT Club 07,Botola Pro,GK,Right,192,9.9,2029
+P0416,Mateo Silva,24,Brazil,PRE Club 01,Premier League,FB,Right,179,3.6,2029
+P0417,Adam Petrov,22,Morocco,LA  Club 06,La Liga,CB,Right,195,24.6,2031
+P0418,Yassine Okafor,22,Morocco,SER Club 01,Serie A,W,Left,169,5.4,2027
+P0420,Enzo Rossi,26,Portugal,SER Club 06,Serie A,ST,Left,183,2.9,2026
+P0422,Leo Berg,24,France,PRI Club 06,Primeira Liga,GK,Right,194,5.3,2029
+P0423,Samuel Rossi,17,Spain,SER Club 07,Serie A,GK,Right,189,9.7,2028
+P0424,Mateo Ferreira,20,England,BOT Club 01,Botola Pro,GK,Right,185,7.2,2030
+P0425,Victor Garcia,30,Portugal,PRI Club 05,Primeira Liga,CM,Left,178,4.8,2028
+P0426,Amine Berg,23,Belgium,BOT Club 07,Botola Pro,W,Right,175,3.2,2027
+P0427,Leo Silva,27,Netherlands,PRE Club 04,Premier League,CB,Right,192,4.5,2029
+P0430,Noah Benali,25,Netherlands,BOT Club 08,Botola Pro,W,Right,176,1.7,2028
+P0431,Luca Rossi,27,Germany,SER Club 01,Serie A,ST,Right,181,1.6,2031
+P0432,Jonas Okafor,35,Portugal,BOT Club 08,Botola Pro,W,Left,170,0.7,2027
+P0433,Tiago Rossi,32,Italy,LIG Club 07,Ligue 1,AM,Left,177,3.0,2027
+P0434,Victor Duarte,24,Brazil,PRE Club 07,Premier League,W,Left,172,5.1,2029
+P0435,Rayan Haddad,23,Argentina,BUN Club 04,Bundesliga,GK,Right,198,6.9,2026
+P0436,Tiago Silva,24,Spain,LA  Club 05,La Liga,CB,Right,194,4.1,2026
+P0437,Jonas Novak,28,Argentina,BOT Club 03,Botola Pro,CB,Right,190,6.2,2029
+P0439,Enzo Rossi,24,Germany,LA  Club 08,La Liga,W,Right,174,2.7,2029
+P0440,Enzo Keller,32,France,LIG Club 05,Ligue 1,AM,Right,170,1.9,2026
+P0441,Victor Ferreira,25,Argentina,BUN Club 06,Bundesliga,W,Right,173,9.8,2031
+P0442,Hugo Silva,35,Senegal,PRE Club 01,Premier League,CB,Right,188,2.3,2028
+P0443,Tiago Benali,26,Argentina,PRI Club 07,Primeira Liga,W,Left,175,2.2,2026
+P0444,Luca Petrov,33,Morocco,PRI Club 06,Primeira Liga,CB,Right,189,2.4,2027
+P0445,Yassine Novak,27,Netherlands,ERE Club 08,Eredivisie,FB,Right,182,1.5,2027
+P0446,Adam Costa,30,Brazil,LIG Club 02,Ligue 1,AM,Right,173,1.2,2028
+P0447,Yassine Silva,22,Brazil,BUN Club 05,Bundesliga,ST,Right,179,3.5,2028
+P0449,Mateo Keller,27,Italy,LIG Club 05,Ligue 1,GK,Right,194,13.6,2028
+P0450,Luca Okafor,30,Belgium,LA  Club 01,La Liga,CM,Left,176,2.6,2031
+P0451,Omar Okafor,26,Netherlands,PRE Club 04,Premier League,GK,Left,189,5.1,2031
+P0452,Felix Okafor,20,Italy,SER Club 03,Serie A,ST,Right,181,28.6,2028
+P0453,Samuel Benali,20,England,BUN Club 05,Bundesliga,AM,Right,176,3.4,2031
+P0454,Rayan Silva,20,Spain,LA  Club 02,La Liga,CB,Right,189,3.5,2030
+P0455,Marco Berg,18,Netherlands,PRE Club 04,Premier League,CB,Right,200,5.1,2030
+P0457,Yassine Moreau,30,Brazil,SER Club 01,Serie A,ST,Both,185,1.2,2028
+P0458,Enzo Silva,25,Netherlands,LIG Club 07,Ligue 1,DM,Right,173,2.2,2028
+P0459,Marco Keller,17,Belgium,LIG Club 06,Ligue 1,W,Left,172,1.4,2026
+P0460,Rayan Berg,25,Belgium,ERE Club 01,Eredivisie,AM,Right,182,4.4,2026
+P0461,Mateo Haddad,25,England,ERE Club 01,Eredivisie,CM,Both,180,1.7,2029
+P0463,Karim Costa,19,Spain,PRI Club 03,Primeira Liga,ST,Right,185,5.0,2030
+P0464,Amine Fontaine,24,England,SER Club 07,Serie A,FB,Right,187,4.6,2030
+P0466,Leo Duarte,27,Germany,BUN Club 03,Bundesliga,AM,Left,184,12.3,2031
+P0467,Tiago Haddad,28,France,PRE Club 03,Premier League,AM,Right,162,5.3,2028
+P0468,Luca Keller,26,Netherlands,PRI Club 06,Primeira Liga,ST,Right,187,1.5,2029
+P0469,Diego Haddad,27,France,PRE Club 01,Premier League,CB,Right,187,3.2,2031
+P0470,Ivan Haddad,29,France,PRI Club 04,Primeira Liga,CM,Right,166,1.0,2029
+P0471,Yassine Lambert,22,Belgium,PRE Club 03,Premier League,DM,Right,183,5.7,2026
+P0473,Victor Haddad,20,Spain,LIG Club 03,Ligue 1,CB,Right,189,3.9,2028
+P0474,Noah Yilmaz,27,Netherlands,BOT Club 05,Botola Pro,CB,Right,190,7.1,2026
+P0475,Tiago Moreau,26,Brazil,BUN Club 06,Bundesliga,FB,Right,175,4.5,2027
+P0476,Ivan Petrov,23,Portugal,PRE Club 01,Premier League,FB,Both,168,5.5,2030
+P0477,Karim Duarte,25,England,LA  Club 07,La Liga,DM,Right,184,2.9,2026
+P0478,Jonas Garcia,23,Italy,BOT Club 08,Botola Pro,CM,Right,187,2.0,2027
+P0479,Marco Keller,21,Netherlands,ERE Club 06,Eredivisie,AM,Right,182,3.5,2029
+P0480,Victor Silva,24,Senegal,PRE Club 08,Premier League,DM,Right,171,4.1,2026
+P0481,Leo Mansour,21,Morocco,BUN Club 04,Bundesliga,DM,Right,173,1.2,2027
+P0482,Felix Novak,27,Belgium,SER Club 07,Serie A,CB,Right,183,4.4,2031
+P0483,Victor Haddad,21,Morocco,LA  Club 06,La Liga,CM,Right,170,5.2,2029
+P0484,Ivan Berg,28,Morocco,PRI Club 05,Primeira Liga,FB,Right,177,1.8,2031
+P0485,Ivan Yilmaz,21,England,LIG Club 02,Ligue 1,GK,Right,192,4.0,2028
+P0486,Rayan Jansen,23,Netherlands,LA  Club 05,La Liga,DM,Both,174,2.8,2029
+P0487,Karim Yilmaz,23,England,ERE Club 08,Eredivisie,DM,Right,185,2.2,2027
+P0488,Ivan Ferreira,31,Senegal,BUN Club 08,Bundesliga,CB,Right,190,3.8,2028
+P0489,Enzo Ferreira,27,Argentina,PRE Club 04,Premier League,CM,Right,175,4.3,2027
+P0490,Jonas Keller,25,Italy,BUN Club 02,Bundesliga,CM,Right,177,6.4,2030
+P0492,Hugo Duarte,17,England,LA  Club 01,La Liga,AM,Right,174,6.6,2027
+P0493,Noah Costa,25,Netherlands,BOT Club 02,Botola Pro,AM,Right,176,4.1,2028
+P0494,Diego Lambert,34,Germany,ERE Club 05,Eredivisie,FB,Right,178,1.6,2028
+P0495,Yassine Duarte,26,Germany,LA  Club 08,La Liga,W,Right,176,3.6,2027
+P0497,Luca Costa,28,Italy,LIG Club 04,Ligue 1,DM,Right,180,10.0,2027
+P0498,Enzo Berg,29,Spain,PRI Club 03,Primeira Liga,AM,Left,177,5.2,2031
+P0500,Samuel Costa,18,Germany,SER Club 01,Serie A,CM,Both,178,3.8,2031
+P0501,Adam Ortiz,26,Senegal,LIG Club 05,Ligue 1,W,Right,176,7.1,2031
+P0502,Felix Benali,22,Portugal,LIG Club 05,Ligue 1,ST,Right,181,7.9,2029
+P0503,Samuel Jansen,31,Belgium,ERE Club 03,Eredivisie,ST,Left,179,3.9,2030
+P0504,Enzo Rossi,24,Portugal,LA  Club 03,La Liga,CM,Right,181,2.2,2026
+P0505,Enzo Yilmaz,17,England,SER Club 07,Serie A,CM,Right,175,3.4,2031
+P0506,Diego Keller,20,England,LA  Club 02,La Liga,W,Both,176,4.2,2028
+P0507,Samuel Garcia,17,Italy,SER Club 01,Serie A,FB,Right,177,4.0,2030
+P0508,Enzo Novak,25,Belgium,LA  Club 01,La Liga,W,Right,172,2.8,2027
+P0509,Leo Garcia,25,Argentina,PRE Club 08,Premier League,CM,Right,176,2.2,2026
+P0510,Leo Costa,24,Spain,BOT Club 03,Botola Pro,CB,Left,184,1.5,2031
+P0511,Luca Mansour,30,France,PRE Club 01,Premier League,GK,Left,182,4.5,2028
+P0512,Ivan Yilmaz,31,Germany,BOT Club 08,Botola Pro,W,Right,176,2.8,2026
+P0513,Noah Ferreira,25,France,PRE Club 02,Premier League,GK,Right,191,6.6,2029
+P0514,Noah Duarte,17,Brazil,PRI Club 03,Primeira Liga,FB,Right,181,10.1,2026
+P0515,Omar Benali,28,Belgium,SER Club 01,Serie A,FB,Right,174,3.3,2028
+P0516,Enzo Ortiz,28,Morocco,LIG Club 06,Ligue 1,CB,Left,196,3.0,2030
+P0517,Leo Ortiz,27,France,SER Club 06,Serie A,FB,Right,175,2.6,2030
+P0518,Noah Garcia,30,Morocco,BUN Club 07,Bundesliga,W,Right,170,2.0,2028
+P0519,Leo Okafor,21,Italy,BUN Club 03,Bundesliga,GK,Right,185,17.0,2028
+P0520,Mateo Costa,34,England,LIG Club 03,Ligue 1,W,Right,165,0.9,2031
+P0521,Ivan Ortiz,21,Spain,BUN Club 08,Bundesliga,W,Left,182,1.1,2027
+P0522,Omar Okafor,29,Senegal,LIG Club 07,Ligue 1,FB,Right,184,1.5,2026
+P0523,Rayan Mansour,18,Morocco,PRI Club 01,Primeira Liga,CB,Right,190,7.4,2026
+P0524,Diego Haddad,22,France,BUN Club 06,Bundesliga,CM,Left,174,2.5,2030
+P0525,Ivan Petrov,32,Argentina,SER Club 07,Serie A,CB,Both,196,1.5,2028
+P0526,Yassine Rossi,24,Morocco,LA  Club 05,La Liga,FB,Right,175,15.6,2026
+P0527,Mateo Jansen,29,Senegal,SER Club 06,Serie A,ST,Both,181,2.9,2027
+P0528,Enzo Garcia,26,Netherlands,LA  Club 01,La Liga,ST,Right,189,1.8,2026
+P0529,Rayan Ferreira,25,Senegal,LA  Club 01,La Liga,W,Left,177,6.3,2030
+P0530,Marco Yilmaz,31,Morocco,BOT Club 01,Botola Pro,FB,Right,188,2.5,2028
+P0531,Felix Haddad,25,France,PRE Club 02,Premier League,AM,Right,177,3.3,2026
+P0533,Ivan Lambert,22,Morocco,PRI Club 06,Primeira Liga,DM,Right,178,3.2,2029
+P0534,Jonas Benali,28,Brazil,BOT Club 07,Botola Pro,AM,Right,167,3.1,2029
+P0535,Victor Haddad,27,Senegal,LA  Club 03,La Liga,GK,Right,189,10.1,2030
+P0537,Marco Benali,22,England,SER Club 02,Serie A,CM,Right,181,5.9,2026
+P0538,Ivan Lambert,23,Italy,LIG Club 08,Ligue 1,CB,Right,187,5.7,2026
+P0539,Ivan Petrov,24,Brazil,BOT Club 01,Botola Pro,CB,Right,182,0.4,2028
+P0541,Amine Keller,23,Spain,LA  Club 01,La Liga,ST,Both,187,1.7,2029
+P0542,Noah Costa,22,Germany,SER Club 07,Serie A,CM,Right,180,6.9,2027
+P0543,Leo Garcia,29,Senegal,PRI Club 03,Primeira Liga,W,Right,175,3.1,2029
+P0544,Karim Mansour,29,Netherlands,PRE Club 04,Premier League,ST,Right,178,6.1,2029
+P0545,Mateo Berg,25,Senegal,BUN Club 04,Bundesliga,CB,Right,191,10.9,2027
+P0546,Omar Duarte,24,Portugal,PRE Club 07,Premier League,DM,Left,165,0.8,2030
+P0547,Felix Yilmaz,26,England,LA  Club 03,La Liga,DM,Right,183,2.5,2028
+P0548,Karim Duarte,22,England,BOT Club 01,Botola Pro,CB,Right,200,4.5,2026
+P0549,Adam Lambert,21,Belgium,PRE Club 04,Premier League,W,Right,166,3.7,2028
+P0550,Noah Silva,22,Spain,SER Club 03,Serie A,DM,Right,180,6.2,2030
+P0551,Enzo Haddad,23,Netherlands,BOT Club 06,Botola Pro,DM,Left,181,3.2,2030
+P0552,Omar Rossi,21,Spain,LIG Club 07,Ligue 1,CB,Right,185,10.7,2027
+P0553,Rayan Jansen,26,Italy,PRE Club 01,Premier League,CB,Right,192,2.8,2030
+P0554,Tiago Ortiz,29,Germany,BUN Club 07,Bundesliga,ST,Right,184,2.2,2028
+P0555,Ivan Haddad,19,Netherlands,BOT Club 01,Botola Pro,GK,Both,191,3.2,2028
+P0557,Yassine Berg,25,England,LIG Club 04,Ligue 1,FB,Left,177,2.1,2031
+P0558,Yassine Petrov,27,Germany,LIG Club 03,Ligue 1,CM,Left,194,4.6,2031
+P0559,Mateo Lambert,25,Netherlands,ERE Club 04,Eredivisie,CM,Right,179,4.7,2027
+P0560,Leo Ferreira,19,Senegal,LA  Club 03,La Liga,CM,Left,179,6.0,2029
+P0561,Samuel Yilmaz,20,Belgium,PRI Club 07,Primeira Liga,CB,Right,178,0.9,2030
+P0562,Ivan Garcia,26,Italy,BOT Club 08,Botola Pro,FB,Right,174,1.1,2029
+P0563,Tiago Ferreira,30,Argentina,LA  Club 07,La Liga,W,Right,180,7.5,2027
+P0565,Omar Berg,27,Portugal,PRI Club 05,Primeira Liga,AM,Right,165,2.3,2027
+P0566,Leo Yilmaz,30,Brazil,ERE Club 04,Eredivisie,AM,Right,176,4.5,2028
+P0568,Victor Mansour,28,Senegal,BUN Club 05,Bundesliga,GK,Right,190,5.5,2031
+P0570,Tiago Yilmaz,25,England,LA  Club 04,La Liga,CM,Right,169,3.3,2030
+P0571,Omar Duarte,19,Brazil,PRI Club 04,Primeira Liga,FB,Right,179,4.8,2031
+P0572,Leo Berg,17,Argentina,BOT Club 05,Botola Pro,W,Both,177,7.0,2031
+P0573,Jonas Ortiz,29,France,ERE Club 06,Eredivisie,CM,Both,169,15.6,2031
+P0574,Felix Jansen,21,Portugal,SER Club 04,Serie A,W,Right,180,9.1,2031
+P0576,Leo Jansen,20,Argentina,PRE Club 07,Premier League,CM,Right,184,8.7,2031
+P0577,Leo Garcia,20,Belgium,BOT Club 04,Botola Pro,ST,Left,185,13.2,2029
+P0578,Felix Petrov,25,Argentina,SER Club 08,Serie A,CM,Right,181,7.7,2026
+P0579,Hugo Fontaine,22,England,PRE Club 02,Premier League,W,Left,177,9.3,2026
+P0580,Victor Berg,27,Italy,PRI Club 08,Primeira Liga,FB,Right,181,4.8,2030
+P0581,Samuel Keller,27,Belgium,ERE Club 03,Eredivisie,CM,Right,169,3.8,2027
+P0582,Rayan Okafor,27,Portugal,LIG Club 05,Ligue 1,CM,Left,170,8.8,2030
+P0583,Samuel Jansen,27,Argentina,PRE Club 03,Premier League,CB,Right,183,5.5,2031
+P0585,Ivan Costa,21,Netherlands,ERE Club 03,Eredivisie,ST,Right,184,3.2,2030
+P0586,Ivan Okafor,25,Germany,PRI Club 06,Primeira Liga,AM,Right,178,4.2,2027
+P0587,Jonas Haddad,30,Netherlands,PRI Club 01,Primeira Liga,CB,Right,193,1.8,2028
+P0588,Adam Duarte,31,Netherlands,LA  Club 07,La Liga,FB,Right,183,1.1,2031
+P0589,Marco Keller,20,England,LA  Club 08,La Liga,CB,Right,183,2.4,2030
+P0590,Tiago Jansen,24,Morocco,BOT Club 05,Botola Pro,GK,Right,191,3.8,2027
+P0591,Samuel Yilmaz,31,Portugal,LIG Club 05,Ligue 1,ST,Right,178,1.5,2031
+P0592,Jonas Mansour,28,Portugal,BUN Club 06,Bundesliga,DM,Right,180,4.6,2028
+P0593,Diego Lambert,26,Spain,SER Club 02,Serie A,FB,Right,179,5.5,2031
+P0594,Luca Benali,25,Spain,ERE Club 06,Eredivisie,CM,Right,161,6.5,2029
+P0595,Mateo Duarte,24,France,PRI Club 02,Primeira Liga,GK,Right,202,5.7,2029
+P0596,Mateo Duarte,27,Netherlands,PRE Club 06,Premier League,FB,Right,180,13.3,2026
+P0597,Leo Moreau,24,Morocco,LIG Club 03,Ligue 1,AM,Left,173,4.3,2028
+P0598,Mateo Duarte,25,England,BOT Club 06,Botola Pro,AM,Right,186,5.8,2030
+P0599,Luca Fontaine,26,Argentina,SER Club 07,Serie A,ST,Right,180,4.0,2031
+P0600,Diego Mansour,23,Spain,SER Club 02,Serie A,AM,Left,177,8.5,2026
+P0601,Noah Jansen,28,Spain,BOT Club 05,Botola Pro,DM,Right,179,2.5,2026
+P0602,Jonas Costa,38,Brazil,PRE Club 04,Premier League,W,Right,182,1.1,2030
+P0603,Adam Duarte,18,Belgium,BUN Club 03,Bundesliga,ST,Right,181,9.9,2028
+P0604,Diego Moreau,27,France,BUN Club 05,Bundesliga,W,Right,175,13.5,2031
+P0605,Luca Costa,22,Italy,PRI Club 08,Primeira Liga,ST,Right,188,1.7,2026
+P0606,Samuel Keller,28,France,LA  Club 01,La Liga,W,Left,177,2.7,2028
+P0608,Luca Moreau,29,Belgium,LA  Club 07,La Liga,CB,Right,193,6.5,2030
+P0609,Luca Ferreira,30,Argentina,PRI Club 05,Primeira Liga,W,Right,187,1.8,2031
+P0610,Diego Benali,26,Morocco,ERE Club 05,Eredivisie,DM,Left,183,0.8,2026
+P0611,Luca Benali,30,Spain,BUN Club 03,Bundesliga,CM,Right,179,3.6,2027
+P0612,Victor Novak,17,Brazil,BUN Club 02,Bundesliga,AM,Right,177,2.1,2031
+P0613,Omar Duarte,32,Portugal,LA  Club 05,La Liga,ST,Right,189,3.3,2026
+P0614,Leo Benali,27,Germany,BOT Club 07,Botola Pro,ST,Right,179,2.2,2031
+P0615,Omar Keller,30,Argentina,ERE Club 02,Eredivisie,FB,Right,176,4.5,2031
+P0616,Rayan Petrov,20,Belgium,SER Club 06,Serie A,W,Right,166,3.0,2026
+P0617,Luca Moreau,22,Italy,BUN Club 06,Bundesliga,W,Right,168,2.5,2026
+P0618,Ivan Yilmaz,26,Germany,ERE Club 07,Eredivisie,FB,Right,174,2.4,2030
+P0620,Enzo Keller,27,Argentina,BUN Club 04,Bundesliga,GK,Right,199,3.9,2029
+P0621,Yassine Novak,30,Morocco,SER Club 04,Serie A,W,Right,177,3.4,2026
+P0622,Enzo Duarte,18,Germany,ERE Club 07,Eredivisie,CM,Right,173,22.8,2029
+P0624,Samuel Fontaine,26,France,LIG Club 04,Ligue 1,DM,Both,188,4.7,2030
+P0626,Noah Lambert,19,Argentina,BUN Club 05,Bundesliga,DM,Right,181,18.5,2028
+P0627,Adam Novak,28,Italy,LIG Club 04,Ligue 1,W,Right,172,2.6,2029
+P0628,Rayan Moreau,17,France,BOT Club 01,Botola Pro,CB,Right,193,1.0,2029
+P0629,Victor Benali,28,Morocco,LIG Club 05,Ligue 1,CM,Right,173,2.3,2031
+P0630,Hugo Duarte,19,Argentina,SER Club 06,Serie A,W,Right,176,8.8,2027
+P0631,Jonas Keller,26,Brazil,LIG Club 08,Ligue 1,ST,Right,193,1.8,2027
+P0632,Felix Okafor,25,Germany,LA  Club 06,La Liga,W,Right,175,4.4,2028
+P0633,Yassine Mansour,30,Spain,PRE Club 01,Premier League,GK,Right,186,2.4,2030
+P0634,Leo Okafor,25,Argentina,ERE Club 05,Eredivisie,FB,Right,179,11.0,2031
+P0635,Karim Garcia,23,England,BOT Club 06,Botola Pro,GK,Right,188,8.9,2027
+P0636,Rayan Jansen,23,Senegal,PRI Club 04,Primeira Liga,CB,Right,180,8.1,2026
+P0637,Mateo Petrov,31,Portugal,LIG Club 04,Ligue 1,AM,Right,180,2.4,2029
+P0638,Leo Lambert,28,Argentina,PRE Club 07,Premier League,AM,Right,182,2.4,2029
+P0639,Tiago Okafor,24,Brazil,BOT Club 05,Botola Pro,W,Right,172,3.7,2028
+P0640,Amine Ferreira,25,France,BUN Club 06,Bundesliga,ST,Right,180,1.8,2027
+P0642,Noah Mansour,27,Argentina,BOT Club 03,Botola Pro,W,Left,173,2.5,2031
+P0644,Felix Ferreira,29,Belgium,ERE Club 08,Eredivisie,CB,Right,182,3.9,2029
+P0645,Leo Keller,26,Belgium,SER Club 05,Serie A,AM,Right,185,8.0,2027
+P0646,Omar Yilmaz,36,Italy,BOT Club 06,Botola Pro,W,Left,176,4.7,2028
+P0647,Victor Ortiz,21,France,BUN Club 01,Bundesliga,GK,Right,193,3.0,2026
+P0648,Enzo Rossi,25,Germany,LIG Club 08,Ligue 1,CM,Right,182,7.5,2027
+P0649,Amine Rossi,33,England,PRI Club 02,Primeira Liga,AM,Right,180,2.6,2028
+P0650,Noah Silva,31,Senegal,ERE Club 08,Eredivisie,GK,Right,188,7.9,2028
+P0651,Amine Keller,23,Spain,LA  Club 04,La Liga,DM,Right,182,10.5,2026
+P0652,Yassine Silva,26,Spain,SER Club 08,Serie A,ST,Right,181,7.6,2031
+P0654,Victor Petrov,27,Netherlands,BOT Club 07,Botola Pro,CB,Right,189,3.4,2029
+P0655,Jonas Ortiz,23,Belgium,ERE Club 08,Eredivisie,W,Right,172,4.6,2028
+P0656,Amine Garcia,25,Senegal,SER Club 05,Serie A,FB,Right,170,3.0,2028
+P0657,Victor Duarte,19,Italy,ERE Club 07,Eredivisie,W,Right,175,4.3,2031
+P0659,Luca Fontaine,27,Netherlands,BUN Club 01,Bundesliga,CM,Right,169,10.9,2031
+P0660,Enzo Haddad,25,Portugal,BUN Club 05,Bundesliga,DM,Right,184,5.2,2028
+P0661,Felix Rossi,19,Belgium,BOT Club 07,Botola Pro,FB,Left,182,0.8,2027
+P0662,Enzo Novak,30,Portugal,LIG Club 07,Ligue 1,ST,Right,195,3.4,2028
+P0663,Luca Ortiz,27,Portugal,LA  Club 05,La Liga,CB,Right,185,1.3,2029
+P0664,Marco Rossi,22,Germany,ERE Club 05,Eredivisie,CB,Right,184,2.7,2028
+P0665,Luca Lambert,24,Spain,LIG Club 05,Ligue 1,FB,Left,171,5.7,2028
+P0666,Adam Mansour,19,England,LIG Club 07,Ligue 1,AM,Left,177,3.7,2026
+P0667,Amine Jansen,21,Senegal,ERE Club 07,Eredivisie,W,Left,175,4.5,2029
+P0668,Yassine Haddad,23,Spain,BOT Club 01,Botola Pro,ST,Right,178,1.7,2030
+P0669,Enzo Silva,31,Argentina,SER Club 05,Serie A,FB,Right,176,1.6,2029
+P0670,Samuel Benali,23,Brazil,BUN Club 04,Bundesliga,DM,Right,171,5.6,2031
+P0671,Rayan Novak,28,Morocco,LA  Club 07,La Liga,CB,Right,192,3.0,2031
+P0673,Yassine Costa,27,England,BUN Club 08,Bundesliga,ST,Right,182,3.6,2026
+P0674,Luca Benali,25,Italy,SER Club 04,Serie A,AM,Right,169,7.9,2031
+P0675,Karim Rossi,29,Germany,ERE Club 06,Eredivisie,CM,Left,175,3.5,2028
+P0676,Tiago Petrov,23,Senegal,BUN Club 01,Bundesliga,DM,Right,180,2.4,2028
+P0677,Luca Haddad,19,Belgium,BUN Club 08,Bundesliga,ST,Right,182,6.2,2028
+P0678,Luca Ferreira,20,France,BUN Club 02,Bundesliga,CM,Right,180,2.8,2027
+P0679,Leo Silva,23,England,SER Club 04,Serie A,CB,Left,194,4.1,2031
+P0680,Noah Okafor,20,Morocco,LA  Club 07,La Liga,FB,Left,181,6.0,2029
+P0682,Omar Haddad,24,France,PRE Club 04,Premier League,CB,Both,194,5.9,2031
+P0683,Leo Moreau,35,Argentina,SER Club 04,Serie A,GK,Left,193,1.3,2028
+P0684,Rayan Berg,18,Argentina,ERE Club 01,Eredivisie,DM,Left,181,6.7,2030
+P0685,Omar Haddad,26,Netherlands,LA  Club 08,La Liga,AM,Left,181,6.5,2029
+P0687,Tiago Fontaine,23,Belgium,ERE Club 01,Eredivisie,DM,Left,184,5.7,2030
+P0688,Rayan Lambert,26,England,ERE Club 04,Eredivisie,ST,Right,175,5.0,2030
+P0689,Felix Haddad,17,Argentina,SER Club 01,Serie A,W,Left,170,5.5,2031
+P0690,Victor Petrov,26,Belgium,PRE Club 02,Premier League,CM,Right,177,2.4,2030
+P0691,Ivan Garcia,33,Argentina,BOT Club 06,Botola Pro,FB,Left,181,0.7,2029
+P0692,Rayan Okafor,24,Argentina,SER Club 06,Serie A,ST,Both,182,6.7,2031
+P0693,Enzo Moreau,27,Portugal,PRI Club 03,Primeira Liga,CB,Right,193,2.6,2026
+P0694,Omar Mansour,30,Senegal,LA  Club 07,La Liga,FB,Both,184,0.5,2030
+P0695,Hugo Jansen,25,France,LA  Club 05,La Liga,ST,Right,188,2.3,2028
+P0696,Rayan Silva,23,Portugal,PRI Club 02,Primeira Liga,CM,Right,184,2.6,2028
+P0699,Marco Fontaine,25,France,PRI Club 07,Primeira Liga,AM,Right,173,2.1,2031
+P0700,Omar Duarte,21,Netherlands,LA  Club 02,La Liga,FB,Right,169,10.2,2028

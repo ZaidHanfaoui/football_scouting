@@ -1,0 +1,72 @@
+// =====================================================================
+// Mesures DAX - Football Analytics & Scouting Platform
+// Coller dans une table dédiée "_Measures" (Saisir des données -> table vide)
+// =====================================================================
+
+// ---------- KPI généraux ----------
+Players = DISTINCTCOUNT ( dim_player[player_id] )
+
+Avg Age = AVERAGE ( dim_player[age] )
+
+Avg Scouting Score = AVERAGE ( fact_scores[scouting_score] )
+
+Total Market Value (M€) = SUM ( dim_player[market_value_m] )
+
+Avg Market Value (M€) = AVERAGE ( dim_player[market_value_m] )
+
+Hidden Gems =
+CALCULATE ( DISTINCTCOUNT ( fact_scores[player_id] ), fact_scores[is_hidden_gem] = TRUE () )
+
+Value For Money = DIVIDE ( [Avg Scouting Score], [Avg Market Value (M€)] )
+
+// ---------- Performance (agrégations correctes : on divise les sommes) ----------
+Minutes Played = SUM ( fact_player_season[minutes] )
+
+Goals = SUM ( fact_player_season[goals] )
+
+xG = SUM ( fact_player_season[xg] )
+
+Goals per 90 = DIVIDE ( [Goals], [Minutes Played] / 90 )
+
+xG per 90 = DIVIDE ( [xG], [Minutes Played] / 90 )
+
+Goals - xG = [Goals] - [xG]
+
+Pass Completion % =
+DIVIDE (
+    SUM ( fact_player_season[passes_completed] ),
+    SUM ( fact_player_season[passes_attempted] )
+)
+
+// ---------- Métrique dynamique (table déconnectée "Metric Selector") ----------
+// Metric Selector = DATATABLE ( "Metric", STRING, { {"Buts/90"}, {"xG/90"}, {"xA/90"}, {"Passes clés/90"} } )
+Selected Metric (avg) =
+SWITCH (
+    SELECTEDVALUE ( 'Metric Selector'[Metric] ),
+    "Buts/90", AVERAGE ( fact_player_season[goals_p90] ),
+    "xG/90", AVERAGE ( fact_player_season[xg_p90] ),
+    "xA/90", AVERAGE ( fact_player_season[xa_p90] ),
+    "Passes clés/90", AVERAGE ( fact_player_season[key_passes_p90] ),
+    BLANK ()
+)
+
+// ---------- Percentile du joueur sélectionné (radar) ----------
+Radar Percentile = AVERAGE ( radar_long[percentile] )
+
+// ---------- Joueurs similaires (relation inactive sur similar_player_id) ----------
+Similarity = AVERAGE ( similar_players[similarity] )
+
+Similar Player Name =
+CALCULATE (
+    SELECTEDVALUE ( dim_player[player_name] ),
+    USERELATIONSHIP ( similar_players[similar_player_id], dim_player[player_id] )
+)
+
+// ---------- Bandes d'âge ----------
+// Colonne calculée sur dim_player :
+// Age Band = SWITCH ( TRUE (), dim_player[age] <= 21, "U21", dim_player[age] <= 24, "22-24",
+//                     dim_player[age] <= 29, "25-29", "30+" )
+
+// ---------- Contrats ----------
+Contracts Expiring (<= 2027) =
+CALCULATE ( DISTINCTCOUNT ( dim_player[player_id] ), dim_player[contract_end_year] <= 2027 )
